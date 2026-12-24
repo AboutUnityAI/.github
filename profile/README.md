@@ -15,6 +15,10 @@
 - [MissileCommandAI_Unity](https://github.com/AboutUnityAI/MissileCommandAI_Unity)
 - [npc-engine-unity](https://github.com/AboutUnityAI/npc-engine-unity)
 
+## 行为树示例
+
+[Unity-behavior-tree](https://github.com/AboutUnityAI/Unity-behavior-tree)
+
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity)
